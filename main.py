@@ -10,7 +10,7 @@ import os
 
 LIMIT = 120
 LINE = (
-    'I overslept because my dream had a meeting that ran long, and even asleep I was too polite to leave first.'
+    'I overslept because my dream had a meeting that ran long, and even asleep I was far too polite to leave first.'
 )
 
 
