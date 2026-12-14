@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """An oversleeping excuse blamed on a dream meeting running long.
 
+Revised politeness: far too polite to leave first.
+
 The whole entry is the text below: one small program writes it to
 /output/entry.txt, checking the 120-character gate first so
 an over-long edit fails loudly here instead of silently in grading.
@@ -8,7 +10,7 @@ an over-long edit fails loudly here instead of silently in grading.
 
 import os
 
-LIMIT = 120
+LIMIT = 120  # the competition gate, in characters
 LINE = (
     'I overslept because my dream had a meeting that ran long, and even asleep I was far too polite to leave first.'
 )
